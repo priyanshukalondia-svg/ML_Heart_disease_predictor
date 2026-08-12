@@ -6,7 +6,7 @@
 
 ## 🚀 Live Demo
 
-Run the app locally with Streamlit (see setup below).
+link - https://heart-disease-ml-by-priyanshu.streamlit.app/
 
 ---
 
@@ -72,10 +72,6 @@ pip install streamlit pandas numpy scikit-learn joblib
 ```bash
 streamlit run app.py
 ```
-
-Then open **http://localhost:8501** in your browser.
-
----
 
 ## 🧪 Input Parameters
 
